@@ -10,3 +10,6 @@ Goals
 - Add a ms response time upper limit
 - Allow triggering of the NIC restart based on user defined conditions
 - Logging warnings and attempt to provide an analysis
+
+View:
+
